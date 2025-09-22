@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Password Generator</h1>
+
+    <div class="password-box">
+        <input type="text" id="passwordOutput" readonly>
+        <button id="copyButton">Copy</button>
+    </div>
+
+    <div class="options">
+        <div class="option-item">
+            <label for="passwordLength">Password Length:</label>
+            <input type="number" id="passwordLength" min="4" max="50" value="12">
+        </div>
+
+        <div class="checkbox-options">
+            <div class="option-item">
+                <input type="checkbox" id="uppercase" checked>
+                <label for="uppercase">Include Uppercase</label>
+            </div>
+
+            <div class="option-item">
+                <input type="checkbox" id="lowercase" checked>
+                <label for="lowercase">Include Lowercase</label>
+            </div>
+
+            <div class="option-item">
+                <input type="checkbox" id="numbers" checked>
+                <label for="numbers">Include Numbers</label>
+            </div>
+
+            <div class="option-item">
+                <input type="checkbox" id="special" checked>
+                <label for="special">Include Special Characters</label>
+            </div>
+        </div>
+
+        <button id="generateButton" class="generate-btn">Generate Password</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
